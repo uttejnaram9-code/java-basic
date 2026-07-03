@@ -1,0 +1,13 @@
+public class main{
+public int Findthelargest(int[] arr){
+int largest = arr[0];
+for(i = 0; i<arr.lenght; i++){
+if(arr[i] > largest){
+largest = arr[i];
+}
+}
+return largest;
+
+public static void main(String[] args){
+int [] numbers = {5,7,8,9}
+System.out.println(findlargest(numbers));
